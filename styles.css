@@ -1,0 +1,131 @@
+/* ---- Reset Global ---- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Evita que el padding altere el ancho total */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6; /* Fondo gris claro, descansa la vista */
+    color: #333;
+}
+
+/* ---- Componente: Encabezado (Navbar) ---- */
+.header {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo h2 {
+    color: #007bff; /* Azul institucional médico */
+}
+
+.nav a {
+    text-decoration: none;
+    color: #555;
+    margin-left: 20px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav a:hover, .nav a.active {
+    color: #007bff;
+}
+
+/* ---- Componente: Sección de Bienvenida ---- */
+.hero-section {
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-section h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.hero-section p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ---- Componente: Contenedor y Tarjeta ---- */
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.card-formulario {
+    background: white;
+    width: 100%;
+    max-width: 480px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card-formulario h3 {
+    margin-bottom: 25px;
+    color: #333;
+    text-align: center;
+    border-bottom: 2px solid #f4f7f6;
+    padding-bottom: 12px;
+}
+
+/* ---- Componente Interno: Bloques de Entrada ---- */
+.input-group {
+    display: flex;
+    flex-direction: column; /* Alinea label arriba e input abajo */
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+.input-group input, 
+.input-group select {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Efecto visual cuando el usuario hace clic en el campo */
+.input-group input:focus, 
+.input-group select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* ---- Componente: Botón de Registro ---- */
+.btn-enviar {
+    background-color: #28a745; /* Verde para acciones de éxito/confirmación */
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.btn-enviar:hover {
+    background-color: #218838; /* Verde más oscuro al pasar el cursor */
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Central - Registro de Fichas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <h2>🏥 Hospital Central</h2>
+        </div>
+        <nav class="nav">
+            <a href="#">Inicio</a>
+            <a href="#">Especialidades</a>
+            <a href="#" class="active">Registro de Ficha</a>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <h1>Sistema de Registro de Fichas Médicas</h1>
+        <p>Complete el formulario para reservar su atención médica de forma rápida.</p>
+    </section>
+
+    <main class="main-container">
+        <div class="card-formulario">
+            <h3>Formulario de Registro</h3>
+            
+            <form id="form-ficha">
+                
+                <div class="input-group">
+                    <label for="nombre">Nombre Completo del Paciente:</label>
+                    <input 
+                        type="text" 
+                        id="nombre" 
+                        name="nombre" 
+                        placeholder="Ej. Carlos Mamani" 
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="ci">Cédula de Identidad (CI):</label>
+                    <input 
+                        type="text" 
+                        id="ci" 
+                        name="ci" 
+                        placeholder="Número de documento" 
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="especialidad">Especialidad Médica:</label>
+                    <select id="especialidad" name="especialidad" required>
+                        <option value="" disabled selected>Seleccione una especialidad...</option>
+                        <option value="medicina-general">Medicina General</option>
+                        <option value="pediatria">Pediatría</option>
+                        <option value="cardiologia">Cardiología</option>
+                        <option value="traumatologia">Traumatología</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="fecha">Fecha Requerida:</label>
+                    <input 
+                        type="date" 
+                        id="fecha" 
+                        name="fecha" 
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="turno">Turno:</label>
+                    <select id="turno" name="turno" required>
+                        <option value="" disabled selected>Seleccione un turno...</option>
+                        <option value="mañana">Mañana (08:00 - 12:00)</option>
+                        <option value="tarde">Tarde (14:00 - 18:00)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-enviar">Registrar Ficha</button>
+
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>
